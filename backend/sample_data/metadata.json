@@ -1,0 +1,5 @@
+{
+  "security_policy.pdf": {"department": "engineering", "access_tier": 3, "document_date": "2025-05-20"},
+  "sales_q3.csv": {"department": "sales", "access_tier": 2, "document_date": "2025-10-01"},
+  "employee_handbook.md": {"department": "hr", "access_tier": 1, "document_date": "2025-02-10"}
+}

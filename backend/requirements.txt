@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-multipart
+pymupdf
+pandas
+markdown-it-py
+python-frontmatter
+sentence-transformers
+chromadb
+psutil
+numpy
